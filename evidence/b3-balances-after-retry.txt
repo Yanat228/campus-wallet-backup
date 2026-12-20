@@ -1,0 +1,1 @@
+[{"account_id":"8d6bafb5-19fb-45ee-9d75-ea87e94ce6e3","owner_name":"Alice-CWFB-AYANAT-RUN01","balance":"975.00"},{"account_id":"9f7ccb08-2c7a-4cee-8e79-70846b9e2ea7","owner_name":"Bob-CWFB-AYANAT-RUN01","balance":"125.00"}]
