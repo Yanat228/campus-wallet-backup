@@ -1,0 +1,9 @@
+ transfer_id | entries | debits | credits | net 
+-------------+---------+--------+---------+-----
+(0 rows)
+
+ broken_transfers 
+------------------
+                0
+(1 row)
+

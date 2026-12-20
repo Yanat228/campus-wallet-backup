@@ -1,0 +1,6 @@
+                  grp                  | accounts |  total  
+---------------------------------------+----------+---------
+ accounts created by integration tests |       12 | 4240.00
+ experiment accounts                   |        5 | 1200.00
+(2 rows)
+

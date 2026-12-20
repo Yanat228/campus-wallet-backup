@@ -1,0 +1,4 @@
+evidence/b6-probe-1node.txt:110
+evidence/b6-probe-2nodes-recovery.txt:0
+evidence/b6-probe-2nodes.txt:18
+evidence/b6-probe-recovered.txt:22
