@@ -1,0 +1,14 @@
+       owner_name        | balance 
+-------------------------+---------
+ Alice-CWFB-AYANAT-RUN01 |  805.00
+ Bob-CWFB-AYANAT-RUN01   |  295.00
+ Poor-CWFB-AYANAT-RUN01  |   20.00
+ Recv1-CWFB-AYANAT-RUN01 |   80.00
+ Recv2-CWFB-AYANAT-RUN01 |    0.00
+(5 rows)
+
+ my_accounts_total 
+-------------------
+           1200.00
+(1 row)
+

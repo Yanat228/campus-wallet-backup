@@ -1,0 +1,27 @@
+.F....                                                                   [100%]
+=================================== FAILURES ===================================
+_____________________ test_wallet_transfer_and_idempotency _____________________
+
+wallet = ('7bef66da-47db-4702-b41c-70bc7c8d7c9a', '1410823b-e846-4010-b993-8e603aa27e7f')
+
+    def test_wallet_transfer_and_idempotency(wallet):
+        sender, receiver = wallet
+        key = f"test-{uuid.uuid4()}"
+        first = transfer(sender, receiver, 25, key)
+        second = transfer(sender, receiver, 25, key)
+>       assert first.status_code == 201 and second.status_code == 200
+E       assert (201 == 201 and 201 == 200)
+E        +  where 201 = <Response [201 Created]>.status_code
+E        +  and   201 = <Response [201 Created]>.status_code
+
+tests/test_integration.py:54: AssertionError
+=============================== warnings summary ===============================
+tests/test_integration.py::test_upload_backup_loss_and_restore
+tests/test_integration.py::test_upload_backup_loss_and_restore
+  /usr/local/lib/python3.12/site-packages/botocore/auth.py:422: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+    datetime_now = datetime.datetime.utcnow()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_integration.py::test_wallet_transfer_and_idempotency - asse...
+1 failed, 5 passed, 2 warnings in 6.20s
