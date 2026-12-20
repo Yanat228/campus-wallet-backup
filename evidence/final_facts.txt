@@ -1,0 +1,44 @@
+student_name: Zein Ayanat
+== git
+955eba0d893266af028d3457860dd97ebd49bc71
+final-release -> 7266809d9e8eca66658aefa060d97804a22a276f
+endterm -> 24358a9dda8eb8cb3fd4d8f7b22cb0e981003888
+955eba0 2026-12-20 20:16:18 +0500 B9: load test at 1, 5 and 10 concurrent clients
+aa4f4aa 2026-12-20 20:13:27 +0500 B8: clean deployment from final-release tag, smoke test and redeploy
+7266809 2026-12-20 19:53:19 +0500 Fix: idempotent replay of a transfer returns 200 (integration test caught 201)
+1e9cbbd 2026-12-20 19:47:31 +0500 Deployment guide and three-node DATABASE_URL in .env.example
+d6dc9e3 2026-12-20 19:45:05 +0500 B7: wallet reconciliation by account group, ledger check and six integration tests
+fbc5c71 2026-12-20 17:16:44 +0500 B8: deployment evidence
+afea346 2026-12-20 16:51:07 +0500 Final release: idempotent replay returns 200, B7 evidence
+e7e9948 2026-12-20 16:47:42 +0500 B7: reconciliation and integration tests
+265f20a 2026-12-20 16:37:35 +0500 B6: one-node and two-node YugabyteDB failure experiments, recovery and reconciliation
+8c69815 2026-12-20 15:27:00 +0500 B4: deterministic receipt, backup hashes match
+89877de 2026-12-20 15:26:59 +0500 B3: idempotent retry and last-balance race (201 vs 409)
+cb57a3f 2026-12-20 15:26:59 +0500 B2: accounts and first atomic transfer with two ledger entries
+a8cbbe1 2026-12-20 15:16:59 +0500 B1: three-node YugabyteDB cluster (yb_servers output)
+7ba7405 2026-12-07 15:45:53 +0500 Add files via upload
+24358a9 2026-12-06 18:28:40 +0500 A5: integration test passed, evidence added
+c50e14c 2026-12-06 18:26:51 +0500 A4: original loss simulated, restored from verified backup (hashes match)
+6ab1f1e 2026-12-06 18:17:30 +0500 A3: upload, catalogue entry, verified backup (hashes match)
+72cce45 2026-12-06 18:00:50 +0500 A1: MinIO running, bucket created and versioning enabled
+950f2ce 2026-12-06 17:32:02 +0500 Initial project skeleton from lab reference code
+== docker
+Docker version 29.2.1, build a5c7197
+Docker Compose version v5.1.0
+ Operating System: Docker Desktop
+ CPUs: 4
+ Total Memory: 5.788GiB
+== host
+
+
+Caption : Майкрософт Windows 11 Pro
+Version : 10.0.26300
+
+
+
+
+RAM_GB: 15.7
+CPU: 11th Gen Intel(R) Core(TM) i7-11370H @ 3.30GHz
+== time
+Sun Dec 20 20:17:10     2026
+Sun Dec 20 15:17:10 UTC 2026
