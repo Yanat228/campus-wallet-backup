@@ -1,0 +1,5 @@
+backup-worker-1-1  | 2026-12-20 10:29:05,971 INFO starting worker=worker-1 run=CWFB-AYANAT-RUN01
+backup-worker-2-1  | 2026-12-20 10:29:05,912 INFO starting worker=worker-2 run=CWFB-AYANAT-RUN01
+backup-worker-2-1  | 2026-12-20 10:30:02,210 INFO backup verified file=4c20e0bb-705d-4250-8725-d2312f5cc6f7 attempts=1
+backup-worker-2-1  | 2026-12-20 10:34:15,512 INFO starting worker=worker-2 run=CWFB-AYANAT-RUN01
+backup-worker-2-1  | 2026-12-20 10:35:31,323 INFO backup verified file=040f674e-91e5-4dfd-9bb0-90d9980431d0 attempts=2
