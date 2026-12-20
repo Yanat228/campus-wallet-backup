@@ -1,0 +1,40 @@
+api-1  |     init_db()
+api-1  |   File "/service/app/db.py", line 11, in init_db
+api-1  |     with connect() as conn:
+api-1  |          ^^^^^^^^^
+api-1  |   File "/service/app/db.py", line 7, in connect
+api-1  |     return psycopg.connect(settings.database_url, row_factory=dict_row)
+api-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 96, in connect
+api-1  |     attempts = conninfo_attempts(params)
+api-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/_conninfo_attempts.py", line 53, in conninfo_attempts
+api-1  |     raise e.OperationalError(str(last_exc))
+api-1  | psycopg.OperationalError: [Errno -5] No address associated with hostname
+api-1  | 
+api-1  | ERROR:    Application startup failed. Exiting.
+api-1  | INFO:     Started server process [1]
+api-1  | INFO:     Waiting for application startup.
+api-1  | ERROR:    Traceback (most recent call last):
+api-1  |   File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 692, in lifespan
+api-1  |     async with self.lifespan_context(app) as maybe_state:
+api-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.12/contextlib.py", line 210, in __aenter__
+api-1  |     return await anext(self.gen)
+api-1  |            ^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/service/app/main.py", line 18, in lifespan
+api-1  |     init_db()
+api-1  |   File "/service/app/db.py", line 11, in init_db
+api-1  |     with connect() as conn:
+api-1  |          ^^^^^^^^^
+api-1  |   File "/service/app/db.py", line 7, in connect
+api-1  |     return psycopg.connect(settings.database_url, row_factory=dict_row)
+api-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/connection.py", line 96, in connect
+api-1  |     attempts = conninfo_attempts(params)
+api-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^
+api-1  |   File "/usr/local/lib/python3.12/site-packages/psycopg/_conninfo_attempts.py", line 53, in conninfo_attempts
+api-1  |     raise e.OperationalError(str(last_exc))
+api-1  | psycopg.OperationalError: [Errno -2] Name or service not known
+api-1  | 
+api-1  | ERROR:    Application startup failed. Exiting.
