@@ -133,3 +133,29 @@ Persistent Docker volumes are not backups. The three database containers on one 
 - You must understand and be able to modify every part of the submitted code.
  
 The source is syntax-checked reference code. Each student must run their own integration, recovery, failure, and deployment tests and submit actual results.
+
+## Deployment guide (final project)
+
+Requirements: Docker Desktop with about 8 GB of free RAM, Git, AWS CLI. On Windows use Git Bash.
+
+1. Clone and check out the tag:
+   `git clone https://github.com/Yanat228/campus-wallet-backup.git campus-wallet-final && cd campus-wallet-final && git checkout final-release`
+2. `cp .env.example .env` and fill in real values (RUN_ID, ADMIN_TOKEN, S3_BUCKET, MinIO credentials).
+   DATABASE_URL already lists yb1, yb2 and yb3. Never commit `.env`.
+3. Load the variables: `set -a; source .env; set +a` and `export AWS_DEFAULT_REGION=us-east-1`.
+4. Start MinIO and create the bucket once:
+   `docker compose up -d minio`
+   `aws s3api create-bucket --bucket "$S3_BUCKET" --endpoint-url http://localhost:9000`
+   `aws s3api put-bucket-versioning --bucket "$S3_BUCKET" --endpoint-url http://localhost:9000 --versioning-configuration Status=Enabled`
+5. Start the full stack: `docker compose --profile cluster up -d --build`
+6. Check: `docker compose --profile cluster ps` (7 services) and `curl http://localhost:8000/health` (returns the RUN_ID).
+7. Tests: `docker compose exec -T api pytest -q tests/test_integration.py`
+8. Stop without losing data: `docker compose --profile cluster down` (never add `-v`).
+
+Notes for Docker Desktop on Windows:
+- Variables exported in the shell override `.env`. After editing `.env`, unset them or open a new terminal.
+- If a yb container restarts with `PermissionError ... /home/yugabyte/yb_data`, fix the owner of its volume:
+  `docker run --rm --user root --entrypoint chown -v <project>_yb1-data:/data yugabytedb/yugabyte:2026.1.3.2-b1 -R yugabyte /data`
+- In Git Bash use `docker compose exec -T` and `MSYS_NO_PATHCONV=1` before `docker run -v`.
+
+Raw evidence (command outputs, SQL results, hashes, failure experiments, load results) is in `evidence/`.
