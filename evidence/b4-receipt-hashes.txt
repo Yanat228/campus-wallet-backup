@@ -1,0 +1,21 @@
+14c240f8d373925a78702f50da0c1e087e161db9de453c98887ecde85646c4cb *receipt-original.json
+14c240f8d373925a78702f50da0c1e087e161db9de453c98887ecde85646c4cb *receipt-backup.json
+{
+  "amount": "25.00",
+  "from_account": "8d6bafb5-19fb-45ee-9d75-ea87e94ce6e3",
+  "ledger": [
+    {
+      "account_id": "9f7ccb08-2c7a-4cee-8e79-70846b9e2ea7",
+      "amount": "25.00",
+      "direction": "CREDIT"
+    },
+    {
+      "account_id": "8d6bafb5-19fb-45ee-9d75-ea87e94ce6e3",
+      "amount": "25.00",
+      "direction": "DEBIT"
+    }
+  ],
+  "run_id": "CWFB-AYANAT-RUN01",
+  "to_account": "9f7ccb08-2c7a-4cee-8e79-70846b9e2ea7",
+  "transfer_id": "ded29ea4-cd28-43c9-89a7-0db25df721fc"
+}
