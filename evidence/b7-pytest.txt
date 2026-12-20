@@ -2,7 +2,7 @@
 =================================== FAILURES ===================================
 _____________________ test_wallet_transfer_and_idempotency _____________________
 
-wallet = ('7bef66da-47db-4702-b41c-70bc7c8d7c9a', '1410823b-e846-4010-b993-8e603aa27e7f')
+wallet = ('8cf22a3b-7625-4d84-b294-ce1594b04824', 'da604c31-f67a-482e-b7e6-f305ca9d22bb')
 
     def test_wallet_transfer_and_idempotency(wallet):
         sender, receiver = wallet
