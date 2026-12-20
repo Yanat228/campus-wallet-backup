@@ -1,0 +1,22 @@
+=== smoke test 2026-12-20T15:12:04Z tag=final-release commit=7266809 RUN_ID=CWFB-AYANAT-RUN01
+--- health
+{"status":"ok","run_id":"CWFB-AYANAT-RUN01"}
+--- accounts
+{"account_id":"36a93867-ffce-4ec8-a241-9cf0cf6fabc9","owner_name":"Alice-CWFB-AYANAT-RUN01","balance":"1000.00","run_id":"CWFB-AYANAT-RUN01"}
+{"account_id":"7c5b243a-b78b-4165-a802-95cd4a9a0d51","owner_name":"Bob-CWFB-AYANAT-RUN01","balance":"100.00","run_id":"CWFB-AYANAT-RUN01"}
+--- transfer 25.00
+{"transfer_id":"a639903f-0683-4587-88aa-54244e800de5","run_id":"CWFB-AYANAT-RUN01","idempotency_key":"deploy-CWFB-AYANAT-RUN01-001","from_account":"36a93867-ffce-4ec8-a241-9cf0cf6fabc9","to_account":"7c5b243a-b78b-4165-a802-95cd4a9a0d51","amount":"25.00","status":"RECEIPT_PENDING","receipt":{"file_id":"8b682f38-2bbf-4306-888f-00ae58d491ab","run_id":"CWFB-AYANAT-RUN01","owner_name":"wallet-service","original_name":"receipt-a639903f-0683-4587-88aa-54244e800de5.json","file_kind":"RECEIPT","transfer_id":"a639903f-0683-4587-88aa-54244e800de5","sha256":null,"size_bytes":null,"status":"PENDING"}}
+--- ledger
+[{"entry_id":"8390bd8f-a1ca-4625-b04a-1b29fe3d45a1","account_id":"7c5b243a-b78b-4165-a802-95cd4a9a0d51","direction":"CREDIT","amount":"25.00"},{"entry_id":"bbe452bc-8eea-4f7d-8ce0-917174f745eb","account_id":"36a93867-ffce-4ec8-a241-9cf0cf6fabc9","direction":"DEBIT","amount":"25.00"}]
+--- receipt catalogue
+{"file":{"file_id":"8b682f38-2bbf-4306-888f-00ae58d491ab","run_id":"CWFB-AYANAT-RUN01","owner_name":"wallet-service","original_name":"receipt-a639903f-0683-4587-88aa-54244e800de5.json","file_kind":"RECEIPT","transfer_id":"a639903f-0683-4587-88aa-54244e800de5","sha256":"d8c3ad679b88115a64be4ab704364d8277535e11799dd5f6d9a7678ca64359d4","size_bytes":496,"status":"BACKED_UP"},"backup_job":{"status":"VERIFIED","worker_id":"worker-2","attempts":1,"last_error":null}}
+--- original lost
+None
+Deleted original object for the recovery exercise: None
+
+aws: [ERROR]: An error occurred (404) when calling the HeadObject operation: Not Found
+--- restore
+{"file_id":"8b682f38-2bbf-4306-888f-00ae58d491ab","status":"RESTORED","restored_key":"restored/CWFB-AYANAT-RUN01/8b682f38-2bbf-4306-888f-00ae58d491ab/receipt-a639903f-0683-4587-88aa-54244e800de5.json","sha256":"d8c3ad679b88115a64be4ab704364d8277535e11799dd5f6d9a7678ca64359d4"}
+d8c3ad679b88115a64be4ab704364d8277535e11799dd5f6d9a7678ca64359d4 *receipt-before.json
+d8c3ad679b88115a64be4ab704364d8277535e11799dd5f6d9a7678ca64359d4 *receipt-restored.json
+RECEIPT RESTORE PASSED

@@ -1,0 +1,8 @@
+CONTAINER ID   NAME                                    CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+3348745bfbdb   campus-wallet-final-api-1               9.59%     60.86MiB / 5.788GiB   1.03%     15.9kB / 13.6kB   0B / 0B           2
+f37b504af2f7   campus-wallet-final-backup-worker-2-1   0.39%     45.91MiB / 5.788GiB   0.77%     39.5kB / 34.9kB   0B / 0B           1
+b6f0dbc2ece1   campus-wallet-final-backup-worker-1-1   0.38%     45.91MiB / 5.788GiB   0.77%     39.5kB / 34.9kB   0B / 0B           1
+cdfd84f7e906   campus-wallet-final-minio-1             0.01%     67.37MiB / 5.788GiB   1.14%     7.87kB / 2.95kB   0B / 4.1kB        10
+d69d9dd940a8   campus-wallet-final-yb1-1               40.58%    307MiB / 5.788GiB     5.18%     13MB / 9.78MB     369kB / 8.45MB    146
+bb694038d016   campus-wallet-final-yb3-1               17.61%    333.3MiB / 5.788GiB   5.62%     9.72MB / 17.2MB   303kB / 9.47MB    163
+29feabbfff79   campus-wallet-final-yb2-1               4.64%     278MiB / 5.788GiB     4.69%     5.99MB / 1.73MB   49.2kB / 7.71MB   144

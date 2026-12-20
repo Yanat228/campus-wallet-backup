@@ -1,0 +1,82 @@
+=== redeploy 2026-12-20T15:12:32Z
+ Container campus-wallet-final-backup-worker-2-1 Stopping 
+ Container campus-wallet-final-yb3-1 Stopping 
+ Container campus-wallet-final-yb2-1 Stopping 
+ Container campus-wallet-final-api-1 Stopping 
+ Container campus-wallet-final-backup-worker-1-1 Stopping 
+ Container campus-wallet-final-yb2-1 Stopped 
+ Container campus-wallet-final-yb2-1 Removing 
+ Container campus-wallet-final-yb3-1 Stopped 
+ Container campus-wallet-final-yb3-1 Removing 
+ Container campus-wallet-final-yb2-1 Removed 
+ Container campus-wallet-final-yb3-1 Removed 
+ Container campus-wallet-final-api-1 Stopped 
+ Container campus-wallet-final-api-1 Removing 
+ Container campus-wallet-final-api-1 Removed 
+ Container campus-wallet-final-backup-worker-2-1 Stopped 
+ Container campus-wallet-final-backup-worker-2-1 Removing 
+ Container campus-wallet-final-backup-worker-2-1 Removed 
+ Container campus-wallet-final-backup-worker-1-1 Stopped 
+ Container campus-wallet-final-backup-worker-1-1 Removing 
+ Container campus-wallet-final-backup-worker-1-1 Removed 
+ Container campus-wallet-final-minio-1 Stopping 
+ Container campus-wallet-final-yb1-1 Stopping 
+ Container campus-wallet-final-minio-1 Stopped 
+ Container campus-wallet-final-minio-1 Removing 
+ Container campus-wallet-final-minio-1 Removed 
+ Container campus-wallet-final-yb1-1 Stopped 
+ Container campus-wallet-final-yb1-1 Removing 
+ Container campus-wallet-final-yb1-1 Removed 
+ Network campus-wallet-final_default Removing 
+ Network campus-wallet-final_default Removed 
+NAME      IMAGE     COMMAND   SERVICE   CREATED   STATUS    PORTS
+local     campus-wallet-final_minio-data
+local     campus-wallet-final_yb1-data
+local     campus-wallet-final_yb2-data
+local     campus-wallet-final_yb3-data
+ Network campus-wallet-final_default Creating 
+ Network campus-wallet-final_default Created 
+ Container campus-wallet-final-yb2-1 Creating 
+ Container campus-wallet-final-minio-1 Creating 
+ Container campus-wallet-final-yb3-1 Creating 
+ Container campus-wallet-final-yb1-1 Creating 
+ Container campus-wallet-final-yb2-1 Created 
+ Container campus-wallet-final-yb3-1 Created 
+ Container campus-wallet-final-minio-1 Created 
+ Container campus-wallet-final-yb1-1 Created 
+ Container campus-wallet-final-backup-worker-1-1 Creating 
+ Container campus-wallet-final-backup-worker-2-1 Creating 
+ Container campus-wallet-final-api-1 Creating 
+ Container campus-wallet-final-backup-worker-2-1 Created 
+ Container campus-wallet-final-api-1 Created 
+ Container campus-wallet-final-backup-worker-1-1 Created 
+ Container campus-wallet-final-yb3-1 Starting 
+ Container campus-wallet-final-yb2-1 Starting 
+ Container campus-wallet-final-minio-1 Starting 
+ Container campus-wallet-final-yb1-1 Starting 
+ Container campus-wallet-final-yb3-1 Started 
+ Container campus-wallet-final-yb2-1 Started 
+ Container campus-wallet-final-yb1-1 Started 
+ Container campus-wallet-final-minio-1 Started 
+ Container campus-wallet-final-backup-worker-2-1 Starting 
+ Container campus-wallet-final-api-1 Starting 
+ Container campus-wallet-final-backup-worker-1-1 Starting 
+ Container campus-wallet-final-api-1 Started 
+ Container campus-wallet-final-backup-worker-1-1 Started 
+ Container campus-wallet-final-backup-worker-2-1 Started 
+--- health
+{"status":"ok","run_id":"CWFB-AYANAT-RUN01"}
+--- yb_servers
+ host | port | node_type 
+------+------+-----------
+ yb1  | 5433 | primary
+ yb2  | 5433 | primary
+ yb3  | 5433 | primary
+(3 rows)
+
+--- accounts after redeploy
+[{"account_id":"36a93867-ffce-4ec8-a241-9cf0cf6fabc9","owner_name":"Alice-CWFB-AYANAT-RUN01","balance":"975.00"},{"account_id":"7c5b243a-b78b-4165-a802-95cd4a9a0d51","owner_name":"Bob-CWFB-AYANAT-RUN01","balance":"125.00"}]
+--- ledger after redeploy
+[{"entry_id":"8390bd8f-a1ca-4625-b04a-1b29fe3d45a1","account_id":"7c5b243a-b78b-4165-a802-95cd4a9a0d51","direction":"CREDIT","amount":"25.00"},{"entry_id":"bbe452bc-8eea-4f7d-8ce0-917174f745eb","account_id":"36a93867-ffce-4ec8-a241-9cf0cf6fabc9","direction":"DEBIT","amount":"25.00"}]
+--- backup object still in MinIO
+2026-12-20 20:12:07        496 backups/CWFB-AYANAT-RUN01/8b682f38-2bbf-4306-888f-00ae58d491ab/receipt-a639903f-0683-4587-88aa-54244e800de5.json
