@@ -1,0 +1,5 @@
+ Operating System: Docker Desktop
+ CPUs: 4
+ Total Memory: 5.788GiB
+Docker Compose version v5.1.0
+WORKER_DELAY_SECONDS=0 LEASE_SECONDS=15 commit=7266809

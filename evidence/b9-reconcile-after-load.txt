@@ -1,0 +1,12 @@
+      run_id       | total_balance 
+-------------------+---------------
+ CWFB-AYANAT-RUN01 |       1100.00
+(1 row)
+
+  status  | count 
+----------+-------
+ PENDING  |     8
+ RUNNING  |     2
+ VERIFIED |   141
+(3 rows)
+
